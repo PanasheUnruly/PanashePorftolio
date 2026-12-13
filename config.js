@@ -1,0 +1,1 @@
+window.PORTFOLIO={"email": "panashechrismunyoro@gmail.com", "phone": "+263785777584", "linkedin": "https://www.linkedin.com/in/panashe-chris-munyoro-37a2bb334", "github": "https://github.com/PanasheUnruly", "cv": "Panashe-C-Munyoro-CV.pdf"};

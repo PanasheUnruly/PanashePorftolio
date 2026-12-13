@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep all files together. Edit config.js to update your professional links. Before public hosting, replace the CV with a public-safe copy without private address or referee phone numbers. Upload the contents of this folder to your static hosting provider. Internship dates follow the latest CV.
